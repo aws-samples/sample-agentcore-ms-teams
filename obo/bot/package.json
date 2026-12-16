@@ -9,7 +9,7 @@
     "dev": "ts-node src/index.ts"
   },
   "dependencies": {
-    "@azure/identity": "4.13.1",
+    "@azure/identity": "4.14.1",
     "@microsoft/teams-ai": "1.7.4",
     "botbuilder": "4.23.3",
     "botframework-connector": "4.23.3",
