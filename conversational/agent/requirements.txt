@@ -36,7 +36,7 @@ botocore==1.43.96
     #   s3transfer
     #   strands-agents
     #   strands-agents-tools
-certifi==2026.7.22
+certifi==2026.10.18
     # via
     #   httpcore
     #   httpx
